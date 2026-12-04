@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdulfatah-bit.github.io/Zanzibar-Mindcare/sitemap.xml
