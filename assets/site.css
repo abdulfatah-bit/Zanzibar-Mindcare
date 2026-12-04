@@ -89,7 +89,10 @@ strong { color: var(--navy); }
 .brand-name { font-family: var(--head); font-weight: 700; font-size: 1.2rem; line-height: 1.1; display: block; color: var(--navy); }
 .brand-name, .brand-tag { white-space: nowrap; }
 .brand-tag { display: block; font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--teal-dark); margin-top: .2rem; }
-@media (min-width: 1100px) { .brand-tag { display: none; } } /* full menu needs the space */
+/* The full menu plus the tagline need about 1180px: the header gets a wider box,
+   and the tagline hides only on small laptops where it would still collide. */
+.site-header .wrap { max-width: 1320px; }
+@media (min-width: 1100px) and (max-width: 1259px) { .brand-tag { display: none; } }
 .brand { flex-shrink: 0; }
 @media (max-width: 519px) { .brand-tag { display: none; } }
 
